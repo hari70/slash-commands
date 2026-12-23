@@ -1,6 +1,6 @@
 Create or update a client subscription tracker and generate a branded PDF invoice from it: $ARGUMENTS
 
-The toolkit lives at `/Users/harit/AI-Projects/slash-commands/invoicing/invoice.py`.
+The toolkit lives at `/Users/harit/AI-Projects/odyssey-invoicing/invoice.py`.
 It has two subcommands. The **workbook is the single source of truth** — `invoice`
 only ever READS it, so regenerating can never clobber figures the operator typed.
 
@@ -31,7 +31,7 @@ they are not interchangeable:
   for its own GovCloud subscription.)
 
 ```
-python3 /Users/harit/AI-Projects/slash-commands/invoicing/invoice.py init \
+python3 /Users/harit/AI-Projects/odyssey-invoicing/invoice.py init \
   --client "<who you're billing>" \
   --company "<your company>" \
   --mode <subscriptions|services> \
@@ -50,7 +50,7 @@ real figure.
 ## Generate the invoice
 
 ```
-python3 /Users/harit/AI-Projects/slash-commands/invoicing/invoice.py invoice \
+python3 /Users/harit/AI-Projects/odyssey-invoicing/invoice.py invoice \
   --book "<path to the workbook>" [--month Sep-2026] [--out <file.pdf>]
 ```
 
