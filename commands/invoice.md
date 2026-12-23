@@ -31,7 +31,7 @@ they are not interchangeable:
   for its own GovCloud subscription.)
 
 ```
-python3 /Users/harit/AI-Projects/odyssey-invoicing/invoice.py init \
+/Users/harit/AI-Projects/odyssey-invoicing/.venv/bin/python /Users/harit/AI-Projects/odyssey-invoicing/invoice.py init \
   --client "<who you're billing>" \
   --company "<your company>" \
   --mode <subscriptions|services> \
@@ -50,7 +50,7 @@ real figure.
 ## Generate the invoice
 
 ```
-python3 /Users/harit/AI-Projects/odyssey-invoicing/invoice.py invoice \
+/Users/harit/AI-Projects/odyssey-invoicing/.venv/bin/python /Users/harit/AI-Projects/odyssey-invoicing/invoice.py invoice \
   --book "<path to the workbook>" [--month Sep-2026] [--out <file.pdf>]
 ```
 
@@ -87,7 +87,7 @@ Check and mention any of these that apply:
   are optional; the block is omitted entirely when both are empty.
 - **From — contact / email / street / city-state-zip / registration** render under the
   logo. All optional, empty lines dropped.
-- Requires `openpyxl` and Chrome/Chromium (headless) for rendering. The PDF is real
+- Requires the project venv (`odyssey-invoicing/.venv`, deps in `requirements.txt`) and Chrome/Chromium (headless) for rendering. The PDF is real
   vector text, not a screenshot.
 - Layout mirrors the Odyssey Tech invoice: logo left, `INVOICE` right, bill-to and
   meta blocks, dark-header items table, footer. If no logo path resolves, the
